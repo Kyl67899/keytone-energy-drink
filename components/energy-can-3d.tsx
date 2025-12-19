@@ -234,7 +234,7 @@ function EnergyCan() {
 export function EnergyCan3D() {
   return (
     <div className="w-full flex flex-col items-center gap-4">
-      <div className="w-full h-[600px] bg-gradient-to-b from-background to-secondary/20 rounded-xl overflow-hidden">
+      <div className="w-full h-150 bg-linear-to-b from-background to-secondary/20 rounded-xl overflow-hidden">
         <Canvas camera={{ position: [0, 0, 8], fov: 50 }} shadows>
           <Suspense fallback={null}>
             <ambientLight intensity={0.5} />
