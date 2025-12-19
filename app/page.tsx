@@ -4,6 +4,7 @@ import { Hero } from "@/components/hero"
 import { Features } from "@/components/features"
 import { Ingredients } from "@/components/ingredients"
 import { EnergyCan3D } from "@/components/energy-can-3d"
+import Footer from "@/components/Footer"
 
 export default function Home() {
   return (
@@ -21,6 +22,7 @@ export default function Home() {
 
       <Features />
       <Ingredients />
+      <Footer />
     </main>
   )
 }
