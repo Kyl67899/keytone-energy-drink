@@ -16,6 +16,7 @@
 <img src="https://img.shields.io/github/languages/count/Kyl67899/keytone-energy-drink?style=flat&color=0080ff" alt="repo-language-count">
 
 <em>Built with the tools and technologies:</em>
+<br />
 Next.js, Tailwindcss, Three.js, Framer Motion
 </div>
 <br>
